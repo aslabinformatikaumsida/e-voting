@@ -1,0 +1,158 @@
+/* ==============================
+   ADMIN VOTERS MANAGEMENT STYLE
+   ============================== */
+
+:root {
+    --primary: #2563eb;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --dark: #0f172a;
+    --muted: #64748b;
+    --bg-soft: #f8fafc;
+}
+
+/* Page spacing */
+.container-fluid {
+    padding-bottom: 40px;
+}
+
+/* Page title */
+h1.h2 {
+    color: var(--dark);
+    letter-spacing: 0.3px;
+}
+
+/* Toolbar buttons */
+.btn-toolbar .btn {
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-toolbar .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* Card */
+.card {
+    border-radius: 18px;
+    background: #ffffff;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Table wrapper */
+.table-responsive {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* DataTables table */
+#myTable {
+    width: 100% !important;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.95rem;
+}
+
+/* Table header */
+#myTable thead th {
+    background: var(--bg-soft);
+    color: var(--dark);
+    font-weight: 600;
+    padding: 14px 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Table body */
+#myTable tbody td {
+    padding: 14px 12px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+}
+
+/* Hover row */
+#myTable tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Token code */
+#myTable code {
+    background: #eef2ff;
+    color: #3730a3;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+}
+
+/* Status badge */
+.badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 6px 14px;
+}
+
+/* Action button */
+.table .btn-danger {
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+/* DataTables controls */
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    padding: 6px 12px;
+    margin-left: 6px;
+}
+
+/* Pagination */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    border-radius: 8px !important;
+    margin: 0 3px;
+    border: none !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: var(--primary) !important;
+    color: #fff !important;
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 16px;
+    border: none;
+}
+
+.modal-header {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.modal-footer {
+    border-top: 1px solid #f1f5f9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1.h2 {
+        font-size: 1.4rem;
+    }
+
+    .btn-toolbar {
+        margin-top: 10px;
+    }
+
+    #myTable thead {
+        font-size: 0.85rem;
+    }
+
+    #myTable tbody td {
+        font-size: 0.85rem;
+    }
+}

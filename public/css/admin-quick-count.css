@@ -1,0 +1,52 @@
+/* ==============================
+   QUICK COUNT – CREATIVE MODERN
+   ============================== */
+
+.qc-card {
+    border-radius: 28px;
+    background: linear-gradient(160deg, #ffffff, #f1f5f9);
+    backdrop-filter: blur(6px);
+}
+
+.qc-title {
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    color: #0f172a;
+}
+
+/* Chart area */
+.qc-chart {
+    min-height: 360px;
+    padding: 12px;
+}
+
+/* Floating emoji look */
+.apexcharts-datalabel {
+    filter: drop-shadow(0 6px 10px rgba(0,0,0,0.2));
+}
+
+/* X-axis */
+.apexcharts-xaxis-label {
+    fill: #334155 !important;
+}
+
+/* Tooltip */
+.apexcharts-tooltip {
+    border-radius: 14px !important;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.18) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .qc-title {
+        font-size: 1rem;
+    }
+
+    .qc-chart {
+        min-height: 300px;
+    }
+
+    .apexcharts-datalabel {
+        font-size: 16px !important;
+    }
+}
